@@ -16,4 +16,4 @@ You will need to provide Jack with your public SSH key so he can add it to the s
 
 ## Deploying to staging
 
-The staging site lives at (https://branch-staging.climateaction.tech/)[https://branch-staging.climateaction.tech/]
+The staging site lives at [https://branch-staging.climateaction.tech/](https://branch-staging.climateaction.tech/)
