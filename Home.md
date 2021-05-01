@@ -2,9 +2,11 @@ Welcome to the branch-site wiki - a public set of documentation aimed to help th
 
 ## Repos
 
-The site's main theme is [https://github.com/climateaction-tech/branch-theme](https://github.com/climateaction-tech/branch-theme). It contains the custom WordPress theme for Branch magazine. 
+Site's theme: [https://github.com/climateaction-tech/branch-theme](https://github.com/climateaction-tech/branch-theme).<br/>
+It contains the custom WordPress theme for Branch magazine. 
 
-This repo [https://github.com/climateaction-tech/branch-site](https://github.com/climateaction-tech/branch-site) is the home of the site's documentation and our deployment point. More on our [deployment runbook page](https://github.com/climateaction-tech/branch-site/wiki/Deployment-runbook). 
+Documentation and our deployment springboard: [https://github.com/climateaction-tech/branch-site](https://github.com/climateaction-tech/branch-site) 
+ 
 
 ## Contents
 
