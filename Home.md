@@ -8,8 +8,8 @@ This repo [https://github.com/climateaction-tech/branch-site](https://github.com
 
 ## Contents
 
--> [Deployment runbook page](https://github.com/climateaction-tech/branch-site/wiki/Deployment-runbook)
-
 -> [Getting set-up for local development](https://github.com/climateaction-tech/branch-site/wiki/Getting-set-up-for-local-development)
+
+-> [Deployment runbook page](https://github.com/climateaction-tech/branch-site/wiki/Deployment-runbook)
 
 -> [Server configuration](https://github.com/climateaction-tech/branch-site/wiki/Server-configuration)
