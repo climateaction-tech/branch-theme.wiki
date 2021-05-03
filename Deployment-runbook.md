@@ -12,7 +12,7 @@ Documentation on the key deployment processes and commands for making changes li
 
 ## Authentication
 
-You will need to provide Jack with your public SSH key so he can add it to the server for you. 
+Jack will need to add your SSH key to the server so you can deploy to production and staging.
 
 ## Deploying to staging
 
