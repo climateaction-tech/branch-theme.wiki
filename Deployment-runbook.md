@@ -9,11 +9,16 @@ Documentation on the key deployment processes and commands for making changes li
 1. Deploy the master branch to live.
 1. If not deploying the latest commit to live, ensure the other developers are aware of this and why eg reverting a broken commit.
 
+## Deployment overview
 
-## Authentication
+To deploy to either the staging or production servers you will need:
 
-Jack will need to add your SSH key to the server so you can deploy to production and staging.
+* A local git set-up (deployment is done on the command line)
+* To provide your SSH key to Jack who will add it to the server so you can be authenticated
+
 
 ## Deploying to staging
 
 The staging site lives at [https://branch-staging.climateaction.tech/](https://branch-staging.climateaction.tech/)
+
+## Fixing an accidental deployment
