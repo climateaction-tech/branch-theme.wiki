@@ -16,7 +16,7 @@ Key steps (needs filling out)
 1. Pull a backup from XX
 2. Set-up site locally - recommended approaches are either a Vagrant box like Chassis, or a LAMP stack approach like MAMP
 3. Set up git remotes to [branch-theme repo](https://github.com/climateaction-tech/branch-site) - use remote called `origin` eg `git init`, `git remote add origin git@github.com:climateaction-tech/branch-theme.git`, `git fetch`
-4. Do work in feature branches and push those to the repo
+4. Do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
 
 ## Deployment overview
 
