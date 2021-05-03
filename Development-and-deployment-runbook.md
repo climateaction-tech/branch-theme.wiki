@@ -32,7 +32,7 @@ Key steps (needs filling out)
 
 There are no task managers to setup (like gulp or grunt). File minification is handled by the server.
 
-There are further instructions on the theme set-up inside the [theme's readme file]((https://github.com/climateaction-tech/branch-site)
+There are further instructions on the theme set-up inside the [theme's readme file](https://github.com/climateaction-tech/branch-site)
 
 ***
 
