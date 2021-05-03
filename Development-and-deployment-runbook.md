@@ -12,6 +12,9 @@ Documentation on the key development and deployment processes for developers mak
 
 Contents
 * [Local development](#local-development)
+* [Deployment overview](#deployment-overview)
+* [Deploying to staging](#deploying-to-staging)
+* [Deploying to live](#deploying-to-live)
 
 ## Local development
 
