@@ -30,6 +30,7 @@ Key steps (needs filling out)
 3. Set up a git remote for [branch-theme](https://github.com/climateaction-tech/branch-site) - use remote called `origin` eg `git init`, `git remote add origin git@github.com:climateaction-tech/branch-theme.git`, `git fetch`
 4. Do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
 
+There are no task managers to setup (like gulp or grunt). File minification is handled by the server.
 
 ***
 
