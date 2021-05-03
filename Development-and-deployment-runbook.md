@@ -22,7 +22,7 @@ Key steps (needs filling out)
 
 Deployment works through pushing a branch in [branch-site repo](https://github.com/climateaction-tech/branch-site) to either the staging or production servers.
 
-The [branch-site repo](https://github.com/climateaction-tech/branch-site) contains the [branch-theme repo](https://github.com/climateaction-tech/branch-site) as a submodule, which means you only need deploy via the [branch-site repo](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when devleoping in the [branch-theme repo](https://github.com/climateaction-tech/branch-site).
+The [branch-site repo](https://github.com/climateaction-tech/branch-site) contains the [branch-theme repo](https://github.com/climateaction-tech/branch-site) as a submodule, which means you only need deploy via the [branch-site repo](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when developing in the [branch-theme repo](https://github.com/climateaction-tech/branch-site). We will deliberately not set-up deployment from the [branch-theme repo](https://github.com/climateaction-tech/branch-site) to ensure this safeguard.
 
 To deploy to either the staging or production servers you will need:
 
