@@ -13,3 +13,5 @@ Documentation and our deployment springboard: [https://github.com/climateaction-
 -> [Development and deployment runbook](https://github.com/climateaction-tech/branch-site/wiki/Development-and-deployment-runbook)
 
 -> [Server configuration](https://github.com/climateaction-tech/branch-site/wiki/Server-configuration)
+
+-> [WordPress plugins reference](https://github.com/climateaction-tech/branch-site/wiki/WordPress-plugins)
