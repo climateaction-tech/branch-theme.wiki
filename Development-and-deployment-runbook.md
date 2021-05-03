@@ -9,6 +9,10 @@ Documentation on the key development and deployment processes for developers mak
 1. After successful QA, complete merge and deploy [branch-site](https://github.com/climateaction-tech/branch-site) master branch to live.
 1. If not deploying the latest commit to live, ensure the other developers are aware of this and why eg reverting a broken commit.
 
+
+Contents
+* [Local development](#local-development)
+
 ## Local development
 
 Key steps (needs filling out)
