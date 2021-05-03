@@ -47,7 +47,12 @@ To deploy to either the staging or production servers you will need:
 
 * A local git set-up as above
 * To provide your SSH key to Jack who will add it to the server so you can be authenticated
-* [Git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) set up for [branch-site](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server
+* [Git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) set up for [branch-site](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server eg
+   * origin
+   * staging
+   * production
+
+
 
 
 
