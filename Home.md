@@ -12,6 +12,6 @@ Documentation and our deployment springboard: [https://github.com/climateaction-
 
 -> [Getting set-up for local development](https://github.com/climateaction-tech/branch-site/wiki/Getting-set-up-for-local-development)
 
--> [Deployment runbook page](https://github.com/climateaction-tech/branch-site/wiki/Deployment-runbook)
+-> [Development and deployment runbook](https://github.com/climateaction-tech/branch-site/wiki/Deployment-runbook)
 
 -> [Server configuration](https://github.com/climateaction-tech/branch-site/wiki/Server-configuration)
