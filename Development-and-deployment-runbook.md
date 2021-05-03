@@ -16,6 +16,11 @@ Contents
 * [Deploying to staging](#deploying-to-staging)
 * [Deploying to live](#deploying-to-live)
 
+
+
+***
+
+
 ## Local development
 
 Key steps (needs filling out)
@@ -25,17 +30,26 @@ Key steps (needs filling out)
 3. Set up a git remote for [branch-theme](https://github.com/climateaction-tech/branch-site) - use remote called `origin` eg `git init`, `git remote add origin git@github.com:climateaction-tech/branch-theme.git`, `git fetch`
 4. Do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
 
+
+***
+
+
 ## Deployment overview
 
 Deployment works through pushing a branch in [branch-site](https://github.com/climateaction-tech/branch-site) to either the staging or production servers.
 
-[Branch-site](https://github.com/climateaction-tech/branch-site) contains [branch-theme](https://github.com/climateaction-tech/branch-site) as a submodul. This means you only need deploy via [branch-site](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when developing in [branch-theme](https://github.com/climateaction-tech/branch-site) (we've all been there!). We will deliberately not set-up deployment from [branch-theme](https://github.com/climateaction-tech/branch-site) to ensure this safeguard.
+[Branch-site](https://github.com/climateaction-tech/branch-site) contains [branch-theme](https://github.com/climateaction-tech/branch-site) as a submodule. This means you only need deploy via [branch-site](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when developing in [branch-theme](https://github.com/climateaction-tech/branch-site) (we've all been there!). We will deliberately not set-up deployment from [branch-theme](https://github.com/climateaction-tech/branch-site) to ensure this safeguard.
 
 To deploy to either the staging or production servers you will need:
 
 * A local git set-up as above
 * To provide your SSH key to Jack who will add it to the server so you can be authenticated
 * Git remotes set up for [branch-site](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server
+
+
+
+***
+
 
 
 ## Deploying to staging
@@ -52,6 +66,10 @@ The server's SSH name is: XX
 
 ### Deploy to staging
 1. Push branches from the terminal using `git push staging branch-name` or `git push staging master` - take care to push the right branch.
+
+
+
+***
 
 
 ## Deploying to live
