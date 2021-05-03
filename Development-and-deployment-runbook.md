@@ -6,7 +6,7 @@ Documentation on the key development and deployment processes for developers mak
 1. Branches should be pushed and tested on the staging server prior to merging into master.
 1. Use GitHub pull requests to manage merges and approval.
 1. Involve at least one other person in QAing your work and accepting the pull request (where realisitically practical to do so).
-1. After successful QA, complete merge and deploy [branch-site repo](https://github.com/climateaction-tech/branch-site) master branch to live.
+1. After successful QA, complete merge and deploy [branch-site](https://github.com/climateaction-tech/branch-site) master branch to live.
 1. If not deploying the latest commit to live, ensure the other developers are aware of this and why eg reverting a broken commit.
 
 ## Local development
@@ -15,30 +15,32 @@ Key steps (needs filling out)
 
 1. Pull a backup from XX
 2. Set-up site locally - recommended approaches are either a Vagrant box like Chassis, or a LAMP stack approach like MAMP
-3. Set up git remotes to [branch-theme repo](https://github.com/climateaction-tech/branch-site) - use remote called `origin` eg `git init`, `git remote add origin git@github.com:climateaction-tech/branch-theme.git`, `git fetch`
+3. Set up a git remote for [branch-theme](https://github.com/climateaction-tech/branch-site) - use remote called `origin` eg `git init`, `git remote add origin git@github.com:climateaction-tech/branch-theme.git`, `git fetch`
 4. Do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
 
 ## Deployment overview
 
-Deployment works through pushing a branch in [branch-site repo](https://github.com/climateaction-tech/branch-site) to either the staging or production servers.
+Deployment works through pushing a branch in [branch-site](https://github.com/climateaction-tech/branch-site) to either the staging or production servers.
 
-The [branch-site repo](https://github.com/climateaction-tech/branch-site) contains the [branch-theme repo](https://github.com/climateaction-tech/branch-site) as a submodule, which means you only need deploy via the [branch-site repo](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when developing in the [branch-theme repo](https://github.com/climateaction-tech/branch-site). We will deliberately not set-up deployment from the [branch-theme repo](https://github.com/climateaction-tech/branch-site) to ensure this safeguard.
+[Branch-site](https://github.com/climateaction-tech/branch-site) contains [branch-theme](https://github.com/climateaction-tech/branch-site) as a submodul. This means you only need deploy via [branch-site](https://github.com/climateaction-tech/branch-site). This is helpful as it prevents accidental deployment when developing in [branch-theme](https://github.com/climateaction-tech/branch-site) (we've all been there!). We will deliberately not set-up deployment from [branch-theme](https://github.com/climateaction-tech/branch-site) to ensure this safeguard.
 
 To deploy to either the staging or production servers you will need:
 
 * A local git set-up as above
 * To provide your SSH key to Jack who will add it to the server so you can be authenticated
-* Git remotes set up for the [branch-site repo](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server
+* Git remotes set up for [branch-site](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server
 
 
 ## Deploying to staging
 
 The staging site is at [https://branch-staging.climateaction.tech/](https://branch-staging.climateaction.tech/).
 
+The server's SSH name is: XX
+
 ### Deployment setup
 
 1. Ensure you have your local development site already setup.
-1. Initalise the [branch-site repo](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
+1. Initalise [branch-site](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
 1. Create a remote for the staging site using `git remote add staging XX` (NEED SERVER NAME FROM JACK) 
 
 ### Deploy to staging
@@ -49,11 +51,13 @@ The staging site is at [https://branch-staging.climateaction.tech/](https://bran
 
 The live site is at [https://branch.climateaction.tech/](https://branch.climateaction.tech/).
 
+The server's SSH name is: XX
+
 ### Deployment set-up
 
 1. Ensure you have your local development site already setup.
-1. If you haven't already done this for staging deployment, initalise the [branch-site repo](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
-1. Create a remote for the live site using `git remote addproduction XX` (NEED SERVER NAME FROM JACK) 
+1. If you haven't already done this for staging deployment, initalise [branch-site](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
+1. Create a remote for the live site using `git remote add production XX` (NEED SERVER NAME FROM JACK) 
 
 ### Deploy to live
 1. Push branches from the terminal using `git push production master` - take care to push the right branch, 99% of the time this will only the master branch.
