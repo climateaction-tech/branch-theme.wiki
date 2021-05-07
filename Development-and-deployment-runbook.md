@@ -94,3 +94,9 @@ The live site is at [https://branch.climateaction.tech/](https://branch.climatea
 1. Push branches from the terminal using `git push production master` - take care to push the right branch, 99% of the time this will only the master branch.
 
 
+## SSH access
+
+If you SSH public key has been added to the server, you can also use the `branch-dev` user account to SSH into the box. It doesn't have sudo privileges but allows you to see how things are configured.
+
+`ssh branch-dev@branch.climateaction.tech `
+
