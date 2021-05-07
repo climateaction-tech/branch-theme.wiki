@@ -46,7 +46,7 @@ Deployment works through pushing a branch in [branch-site](https://github.com/cl
 To deploy to either the staging or production servers you will need:
 
 * A local git set-up as above
-* To provide your SSH key to Jack who will add it to the server so you can be authenticated
+* To provide your SSH key to Jack who will add it to the server so you can be authenticated - all non-admin users use the `branch-dev` user to SSH in
 * [Git remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) set up for [branch-site](https://github.com/climateaction-tech/branch-site) to connect to either the production or staging server eg
    * origin
    * staging
@@ -64,13 +64,13 @@ To deploy to either the staging or production servers you will need:
 
 The staging site is at [https://branch-staging.climateaction.tech/](https://branch-staging.climateaction.tech/).
 
-The server's SSH name is: XX
 
 ### Deployment setup
 
 1. Ensure you have your local development site already setup.
-1. Initalise [branch-site](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
-1. Create a remote for the staging site using `git remote add staging XX` (NEED SERVER NAME FROM JACK) 
+1. Ensure Jack has added your public SSH key to the server
+1. Initalise [branch-site](https://github.com/climateaction-tech/branch-site) repo on your lcoal machine 
+1. Create a remote for the staging site using `git remote add staging ssh://branch-dev@branch.climateaction.tech/var/repo/branch-site-staging.git`
 
 ### Deploy to staging
 1. Push branches from the terminal using `git push staging branch-name` or `git push staging master` - take care to push the right branch.
@@ -84,13 +84,11 @@ The server's SSH name is: XX
 
 The live site is at [https://branch.climateaction.tech/](https://branch.climateaction.tech/).
 
-The server's SSH name is: XX
-
 ### Deployment set-up
 
 1. Ensure you have your local development site already setup.
-1. If you haven't already done this for staging deployment, initalise [branch-site](https://github.com/climateaction-tech/branch-site) connection - NEED FURthER INSTRUCTION FROM JACK ON HOW BEST TO DO THIS
-1. Create a remote for the live site using `git remote add production XX` (NEED SERVER NAME FROM JACK) 
+1. If you haven't already done this for staging deployment, initalise [branch-site](https://github.com/climateaction-tech/branch-site) connection
+1. Create a remote for the live site using `git remote add production ssh://branch-dev@branch.climateaction.tech/var/repo/branch-site.git`
 
 ### Deploy to live
 1. Push branches from the terminal using `git push production master` - take care to push the right branch, 99% of the time this will only the master branch.
