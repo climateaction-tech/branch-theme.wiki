@@ -107,12 +107,7 @@ The live site is at [https://branch.climateaction.tech/](https://branch.climatea
 1. Ensure you have your local development site already set up as per the [Local development instructions](#local-development)
 1. Ensure Jack has added your public SSH key to the server
 1. `cd` into the root directory of the branch-site directory
-1. Create a remote for the staging site using `it remote add production ssh://branch-dev@branch.climateaction.tech/var/repo/branch-site.git
-
-
-
-
-
+1. Create a remote for the staging site using `git remote add production ssh://branch-dev@branch.climateaction.tech/var/repo/branch-site.git`
 
 
 ### Deploy to live
@@ -123,7 +118,7 @@ The live site is at [https://branch.climateaction.tech/](https://branch.climatea
 1. Now you need to let the `branch-site` repo know of the changes in the `branch-theme` submodule.
 1. `cd` into the root directory of the branch-site directory.
 1. Run `git status` and you will see that the submodule has been modified.
-1. Run `git add .` to stage the changes, and commit `git commit -m "Modified theme files" (please use a more description commit message though!).
+1. Run `git add .` to stage the changes, and commit `git commit -m "Modified theme files"` (please use a more description commit message though!).
 1. Run `git push origin master` to push your changes to the central repo.
 1. Now deploy to the staging server `git push production master` - take care to push the right branch (although it is very unlikely we'll have.
 
