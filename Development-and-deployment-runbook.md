@@ -11,8 +11,9 @@ Documentation on the key development and deployment processes for developers mak
 
 
 Contents
-* [Local development](#local-development)
+* [Repo overview](#repo-overview)
 * [Deployment overview](#deployment-overview)
+* [Local development](#local-development)
 * [Deploying to staging](#deploying-to-staging)
 * [Deploying to live](#deploying-to-live)
 
@@ -30,22 +31,6 @@ There is some additional set-up to get the submodule working initially and a few
 
 
 
-## Local development
-
-Key steps (needs filling out)
-
-1. Pull a backup from XX
-1. Set-up site locally - recommended approaches are either a Vagrant box like Chassis, or a LAMP stack approach like MAMP, or [Flywheel](https://localwp.com/)
-1. Initialise the [branch site repo](https://github.com/climateaction-tech/branch-site) in your `wp-content` folder using `git clone git@github.com:climateaction-tech/branch-site.git`
-1. To pull down the files inside the submodule, in this case the theme files, from the branch-site root directory, run `git submodule init` then `git submodule update`
-1. Now you wil have two separate git repos inside of each other, branch-theme (the submodule) is inside branch-site. Once submodules are properly initialized and updated within a parent repository they can be utilized exactly like stand-alone repositories.
-1. When working on the theme, do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
-
-There are no task managers to setup (like gulp or grunt). File minification is handled by the server.
-
-There are further instructions on the theme set-up inside the [theme's readme file](https://github.com/climateaction-tech/branch-site)
-
-***
 
 
 ## Deployment overview
@@ -61,6 +46,24 @@ To deploy to either the staging or production servers you will need:
    * staging
    * production
 
+
+***
+
+
+## Local development
+
+Key steps (needs filling out)
+
+1. Pull a backup from XX
+1. Set-up site locally - recommended approaches are either a Vagrant box like Chassis, or a LAMP stack approach like MAMP, or [Flywheel](https://localwp.com/)
+1. Initialise the [branch site repo](https://github.com/climateaction-tech/branch-site) in your `wp-content` folder using `git clone git@github.com:climateaction-tech/branch-site.git`
+1. To pull down the files inside the submodule, in this case the theme files, from the branch-site root directory, run `git submodule init` then `git submodule update`
+1. Now you wil have two separate git repos inside of each other, branch-theme (the submodule) is inside branch-site. Once submodules are properly initialized and updated within a parent repository they can be utilized exactly like stand-alone repositories.
+1. When working on the theme, do work in feature branches and push those to the repo using `git push origin branch-name` for the first push, and subsequently `git push`
+
+There are no task managers to setup (like gulp or grunt). File minification is handled by the server.
+
+There are further instructions on the theme set-up inside the [theme's readme file](https://github.com/climateaction-tech/branch-site)
 
 ***
 
