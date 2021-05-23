@@ -67,9 +67,10 @@ The staging site is at [https://branch-staging.climateaction.tech/](https://bran
 
 ### Deployment setup
 
-1. Ensure you have your local development site already setup.
+1. Ensure you have your local development site already set up
 1. Ensure Jack has added your public SSH key to the server
-1. Initalise [branch-site](https://github.com/climateaction-tech/branch-site) repo on your lcoal machine 
+1. Clone [branch-site](https://github.com/climateaction-tech/branch-site) repo on your local machine `git clone git@github.com:climateaction-tech/branch-site.git`
+1. `cd` into your new repo
 1. Create a remote for the staging site using `git remote add staging ssh://branch-dev@branch.climateaction.tech/var/repo/branch-site-staging.git`
 
 ### Deploy to staging
