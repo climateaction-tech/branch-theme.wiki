@@ -91,7 +91,7 @@ The staging site is at [https://branch-staging.climateaction.tech/](https://bran
 1. Run `git status` and you will see that the submodule has been modified.
 1. Run `git add .` to stage the changes, and commit `git commit -m "Modified theme files" (please use a more description commit message though!).
 1. Run `git push origin master` to push your changes to the central repo.
-1. Now deploy to the staging server `git push staging master` - take care to push the right branch (although it is very unlikely we'll have .
+1. Now deploy to the staging server `git push staging master` - take care to push the right branch, although it is very unlikely we'll be puhing anything other than the mater branch to staging.
 
 
 
