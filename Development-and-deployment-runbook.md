@@ -10,7 +10,7 @@ Documentation on the key development and deployment processes for developers mak
 1. If not deploying the latest commit to live, ensure the other developers are aware of this and why eg reverting a broken commit.
 
 
-Contents
+## Contents
 * [Repo overview](#repo-overview)
 * [Deployment overview](#deployment-overview)
 * [Local development](#local-development)
