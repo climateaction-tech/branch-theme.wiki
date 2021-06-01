@@ -121,7 +121,7 @@ The live site is at [https://branch.climateaction.tech/](https://branch.climatea
 1. Run `git status` and you will see that the submodule has been modified. If you don't see changes, make sure you have run `git pull` on the theme's master branch.
 1. Run `git add .` to stage the changes, and commit `git commit -m "Modified theme files"` (please use a more description commit message though!).
 1. Run `git push origin master` to push your changes to the central repo.
-1. Now deploy to the staging server `git push production master` - take care to push the right branch (although it is very unlikely we'll have.
+1. Now deploy to the staging server `git push production master` - take care to push the right branch, although it is very unlikely we'll be pushing anything other than the master branch.
 
 
 ## SSH access
