@@ -115,9 +115,10 @@ The live site is at [https://branch.climateaction.tech/](https://branch.climatea
 1. Complete work in a feature branch in the `branch-theme` repo and push the work.
 1. Create a merge request if code review is required.
 1. Merge the new work into the `master` branch of the theme repo, and delete the feature branch.
+1. Pull down your changes to the master branch using `git pull`.
 1. Now you need to let the `branch-site` repo know of the changes in the `branch-theme` submodule.
 1. `cd` into the root directory of the branch-site directory.
-1. Run `git status` and you will see that the submodule has been modified.
+1. Run `git status` and you will see that the submodule has been modified. (If you don't see changes, make sure you have down a `git pull` on the theme's master branch.
 1. Run `git add .` to stage the changes, and commit `git commit -m "Modified theme files"` (please use a more description commit message though!).
 1. Run `git push origin master` to push your changes to the central repo.
 1. Now deploy to the staging server `git push production master` - take care to push the right branch (although it is very unlikely we'll have.
