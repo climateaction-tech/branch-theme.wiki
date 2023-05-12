@@ -10,10 +10,10 @@ Documentation and our deployment springboard: [https://github.com/climateaction-
 
 ## Contents
 
--> [Development and deployment runbook](https://github.com/climateaction-tech/branch-site/wiki/Development-and-deployment-runbook)
+-> [Development and deployment runbook](https://github.com/climateaction-tech/branch-theme/wiki/Development-and-deployment-runbook)
 
--> [Image treatment](https://github.com/climateaction-tech/branch-site/wiki/Image-Treatment)
+-> [Image treatment](https://github.com/climateaction-tech/branch-theme/wiki/Image-Treatment)
 
--> [Server configuration](https://github.com/climateaction-tech/branch-site/wiki/Server-configuration)
+-> [Server configuration](https://github.com/climateaction-tech/branch-theme/wiki/Server-configuration)
 
--> [WordPress plugins reference](https://github.com/climateaction-tech/branch-site/wiki/WordPress-plugins)
+-> [WordPress plugins reference](https://github.com/climateaction-tech/branch-theme/wiki/WordPress-plugins)
