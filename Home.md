@@ -5,7 +5,7 @@ Welcome to the branch-site wiki - a public set of documentation aimed to help th
 Site's theme: [https://github.com/climateaction-tech/branch-theme](https://github.com/climateaction-tech/branch-theme).<br/>
 _Custom WordPress theme specifically for Branch magazine._
 
-Documentation and our deployment springboard: [https://github.com/climateaction-tech/branch-site](https://github.com/climateaction-tech/branch-site) 
+Documentation and our deployment springboard: [https://github.com/climateaction-tech/branch-theme/wiki](https://github.com/climateaction-tech/branch-theme/wiki) 
  
 
 ## Contents
