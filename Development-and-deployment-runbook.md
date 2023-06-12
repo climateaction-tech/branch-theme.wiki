@@ -76,13 +76,19 @@ git push --force origin staging
 
 The live site is at [https://branch.climateaction.tech/](https://branch.climateaction.tech/).
 
+There are two branches to be aware of: `main` and `production`.
+
+`main` is the default branch, and the single source of truth about the code base. `production` is the deployed version of the code on LIVE.
+
+The primary benefit of having a separate production branch is that multiple things can be merged to `main` before actually deploying them. If, for example, we had a series of updates in separate PRs that we wanted to merge for a new issue of the magazine, we can ensure these aren't deployed piecemeal. This approach also makes it easier to test such changes together in a local environment.
+
 ### Deploy to live
 
 1. Complete work in a feature branch in the `branch-theme` repo and push the work.
-1. Create a merge request for `production` and ask for code review from someone else. Code review is generally best practice, but for really tiny or super urgent fixes you can bypass this. Use your judgement.
-1. Wait for feedback/comments and subsequent code review approval. The code review is not usually the one to merge the changes in, this is usually best to be done by the author of the branch.
-1. Complete merge into the `production` branch of the theme repo, and delete the feature branch.
-1. This will trigger a github action and auto-deploy to LIVE.
+1. Create a merge request for `main` and ask for code review from someone else. Code review is generally best practice, but for really tiny or super urgent fixes you can bypass this. Use your judgement.
+1. Wait for feedback/comments and subsequent code review approval. The code reviewer is not usually the one to merge the changes in, this is usually best to be done by the author of the branch.
+1. Complete merge into the `main` branch of the theme repo, and delete the feature branch.
+1. Then merge `main` into the `production` branch. This merge will trigger a github action and auto-deploy to LIVE.
 
 
 ## SSH access
