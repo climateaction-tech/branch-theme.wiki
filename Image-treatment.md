@@ -6,6 +6,14 @@ In **medium intensity mode**, specially optimised images are served instead. The
 
 In **high intensity mode**, images are not displayed at all.
 
+### Over-riding image treatment
+
+There are some circumstances where we might not need/want the carbon-aware image treatment approach.
+
+One such scenario is the in the header and footer. The good news is for these two parts of the site, the image treatment won't apply here by default. The image treatment is restricted to the `.hentry` part of the side.
+
+Another scenario is for logos of supporters or contributors to the site. These files are probably small pngs or svg files. In this case, you can apply a `no-carbon` css class to the image. This will prevent the image treatment from happening meaning the image will display the same in high, medium and low intensity mode.
+
 ## Generating the medium intensity images
 
 _Jack to add the required commands here_
